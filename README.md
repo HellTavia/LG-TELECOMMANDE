@@ -6,8 +6,6 @@ Pas de compte, pas de publicité, aucune bibliothèque externe, moins de 100 Ko 
 **La liste des applis vient de la télé elle-même.** Rien n'est écrit dans le code : la même appli
 convient donc à n'importe quelle télé LG webOS, sans la modifier.
 
-![Aperçu de la version PC](captures/pc.png)
-
 > **État de la version 1.6 :** essayée seulement avec une télé simulée. Elle n'a pas encore été confirmée
 > sur une vraie télé, ni la version PC sur un vrai Windows. Les retours sont les bienvenus.
 
